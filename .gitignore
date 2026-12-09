@@ -1,0 +1,8 @@
+/bin/
+*.exe
+*.out
+.DS_Store
+vendor/
+.idea/
+.vscode/
+/dist/

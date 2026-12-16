@@ -3,7 +3,7 @@ module github.com/NeoMambiOrg/mesh-node
 go 1.25.0
 
 require (
-	fyne.io/systray v1.12.1
+	fyne.io/systray v1.12.2
 	tinygo.org/x/bluetooth v0.17.0
 )
 
